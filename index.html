@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Project AraLo has a new link</title>
+<title>Project AraLo</title>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--pk:#ff8fb8;--pkd:#e0508f;--bl:#6cc3ff;--bld:#2a86d6;--ink:#3b2a55}
@@ -24,9 +24,11 @@ p{line-height:1.5;margin:8px 0}
 .btn:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
 .url{display:block;margin-top:10px;font-weight:600;word-break:break-all;color:var(--bld)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  
 </style>
 </head>
 <body>
+  
 <main class="card">
   <div class="clem" aria-hidden="true">
     <svg viewBox="0 0 200 200"><g fill="#ff7fb0" id="mane"></g>
@@ -48,6 +50,7 @@ p{line-height:1.5;margin:8px 0}
   <button class="btn b" id="copy" type="button">Copy new link</button>
   <p id="msg" aria-live="polite"></p>
 </main>
+  
 <script>
 var m='';for(var i=0;i<10;i++)m+='<circle cx="100" cy="26" r="27" transform="rotate('+i*36+' 100 108)"/>';
 document.getElementById('mane').innerHTML=m;
@@ -57,5 +60,6 @@ document.getElementById('copy').onclick=function(){
   catch(e){s.textContent='Please copy the link above.'}
 };
 </script>
+  
 </body>
 </html>
